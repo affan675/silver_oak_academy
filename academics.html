@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Light mode favicon (warm orange/yellow) -->
+  <link rel="icon" type="image/svg+xml" media="(prefers-color-scheme: light)" href="data:image/svg+xml,
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'>
+  <defs>
+    <linearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'>
+      <stop offset='0%25' stop-color='%23f97316'/>
+      <stop offset='100%25' stop-color='%23eab308'/>
+    </linearGradient>
+  </defs>
+  <circle cx='50' cy='50' r='48' fill='url(%23g)' stroke='%23ffffff' stroke-width='3'/>
+  <path d='M30 70 L30 40 Q50 20 70 40 L70 70 Q50 55 30 70' fill='%23ffffff'/>
+  <line x1='50' y1='20' x2='50' y2='10' stroke='%23ffffff' stroke-width='2'/>
+  <circle cx='50' cy='8' r='3' fill='%23ffffff'/>
+  <text x='50' y='85' text-anchor='middle' fill='%23ffffff' font-size='11' font-family='Arial, sans-serif' font-weight='bold'>SOA</text>
+</svg>">
+
+  <!-- Dark mode favicon (darker background, vibrant icon) -->
+  <link rel="icon" type="image/svg+xml" media="(prefers-color-scheme: dark)" href="data:image/svg+xml,
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'>
+  <defs>
+    <linearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'>
+      <stop offset='0%25' stop-color='%23f97316'/>
+      <stop offset='100%25' stop-color='%23eab308'/>
+    </linearGradient>
+  </defs>
+  <circle cx='50' cy='50' r='48' fill='%23111827' stroke='%23f97316' stroke-width='3'/>
+  <path d='M30 70 L30 40 Q50 20 70 40 L70 70 Q50 55 30 70' fill='url(%23g)'/>
+  <line x1='50' y1='20' x2='50' y2='10' stroke='%23f97316' stroke-width='2'/>
+  <circle cx='50' cy='8' r='3' fill='%23f97316'/>
+  <text x='50' y='85' text-anchor='middle' fill='%23f97316' font-size='11' font-family='Arial, sans-serif' font-weight='bold'>SOA</text>
+</svg>">
+  <title>Academics – Silver Oak Academy</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] },
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+
+<body class="bg-white dark:bg-gray-950 text-gray-900 dark:text-gray-100 transition-colors duration-300">
+  <div id="header-container"></div>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
+    <h1 class="text-4xl font-extrabold text-center mb-16 text-indigo-600 dark:text-indigo-400">Academics</h1>
+
+    <!-- Curriculum Overview -->
+    <section class="mb-16 max-w-3xl mx-auto text-center">
+      <p class="text-lg text-gray-600 dark:text-gray-400 leading-relaxed">
+        We follow the <strong class="text-indigo-600 dark:text-indigo-400">CBSE</strong> and <strong
+          class="text-indigo-600 dark:text-indigo-400">IGCSE</strong> curricula,
+        designed to foster critical thinking, creativity, and global competence. Our integrated approach balances
+        academic excellence with co‑curricular enrichment from primary through senior secondary levels.
+      </p>
+    </section>
+
+    <!-- Streams Grid -->
+    <section class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+      <!-- Science Stream -->
+      <div class="bg-gray-50 dark:bg-gray-800 rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow">
+        <div class="text-5xl mb-4 text-center">🔬</div>
+        <h3 class="text-2xl font-bold text-center mb-4 text-gray-900 dark:text-white">Science</h3>
+        <p class="text-gray-600 dark:text-gray-400">
+          Physics, Chemistry, Mathematics/Biology, Computer Science. Hands‑on lab sessions and research projects prepare
+          students for engineering, medicine, and pure sciences.
+        </p>
+      </div>
+
+      <!-- Commerce Stream -->
+      <div class="bg-gray-50 dark:bg-gray-800 rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow">
+        <div class="text-5xl mb-4 text-center">📈</div>
+        <h3 class="text-2xl font-bold text-center mb-4 text-gray-900 dark:text-white">Commerce</h3>
+        <p class="text-gray-600 dark:text-gray-400">
+          Accountancy, Business Studies, Economics, Mathematics. Case studies, stock‑market games and entrepreneurship
+          cells build real‑world financial acumen.
+        </p>
+      </div>
+
+      <!-- Humanities Stream -->
+      <div class="bg-gray-50 dark:bg-gray-800 rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow">
+        <div class="text-5xl mb-4 text-center">📚</div>
+        <h3 class="text-2xl font-bold text-center mb-4 text-gray-900 dark:text-white">Humanities</h3>
+        <p class="text-gray-600 dark:text-gray-400">
+          History, Political Science, Psychology, Sociology, English. Debates, model‑UN and heritage walks encourage
+          analytical thinking and cultural awareness.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-container"></div>
+
+  <script src="js/main.js"></script>
+  <script src="js/data-fetch.js"></script>
+</body>
+
+</html>

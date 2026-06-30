@@ -1,0 +1,138 @@
+[
+  {
+    "id": 1,
+    "name": "Dr. Anjali Sharma",
+    "subject": "Principal",
+    "experience": "25 years",
+    "bio": "A visionary educator with a PhD in Education, dedicated to holistic student development.",
+    "avatar": "👩‍🏫"
+  },
+  {
+    "id": 2,
+    "name": "Mr. Swapan Mallick",
+    "subject": "Vice Principal & Mathematics",
+    "experience": "20 years",
+    "bio": "Passionate about making numbers come alive and mentoring young minds.",
+    "avatar": "🧑‍🏫"
+  },
+  {
+    "id": 3,
+    "name": "Ms. Priya Kapoor",
+    "subject": "Physics",
+    "experience": "12 years",
+    "bio": "Loves to demonstrate the laws of the universe through hands-on experiments.",
+    "avatar": "👩‍🔬"
+  },
+  {
+    "id": 4,
+    "name": "Mr. Rajat Das",
+    "subject": "English Literature",
+    "experience": "10 years",
+    "bio": "Believes stories shape character and encourages creative writing.",
+    "avatar": "🧑‍🎓"
+  },
+  {
+    "id": 5,
+    "name": "Ms. Sneha Iyer",
+    "subject": "Computer Science",
+    "experience": "8 years",
+    "bio": "Equipping students with coding and computational thinking for the digital age.",
+    "avatar": "👩‍💻"
+  },
+  {
+    "id": 6,
+    "name": "Mr. Arun Mehta",
+    "subject": "History & Civics",
+    "experience": "15 years",
+    "bio": "Makes the past relevant and inspires responsible citizenship.",
+    "avatar": "🧑‍💼"
+  },
+  {
+    "id": 7,
+    "name": "Ms. Kavita Reddy",
+    "subject": "Biology",
+    "experience": "9 years",
+    "bio": "Brings life sciences alive with interactive lab sessions and nature walks.",
+    "avatar": "👩‍⚕️"
+  },
+  {
+    "id": 8,
+    "name": "Mr. Nikhil Joshi",
+    "subject": "Chemistry",
+    "experience": "11 years",
+    "bio": "Turns the lab into a magic show, making molecules memorable.",
+    "avatar": "🧑‍🔬"
+  },
+  {
+    "id": 9,
+    "name": "Ms. Tanya Ghosh",
+    "subject": "Economics & Business Studies",
+    "experience": "7 years",
+    "bio": "Connects classroom theory to real-world markets and entrepreneurship.",
+    "avatar": "👩‍💼"
+  },
+  {
+    "id": 10,
+    "name": "Mr. Vikram Singh",
+    "subject": "Physical Education",
+    "experience": "14 years",
+    "bio": "Promotes fitness, teamwork, and sportsmanship across all age groups.",
+    "avatar": "🧑‍🦱"
+  },
+  {
+    "id": 11,
+    "name": "Ms. Meera Nair",
+    "subject": "Art & Craft",
+    "experience": "6 years",
+    "bio": "Unleashes creativity with colours, clay, and recycled materials.",
+    "avatar": "👩‍🎨"
+  },
+  {
+    "id": 12,
+    "name": "Mr. Rohan Desai",
+    "subject": "Music & Performing Arts",
+    "experience": "13 years",
+    "bio": "Nurtures rhythm and stage confidence, from choir to orchestra.",
+    "avatar": "🧑‍🎤"
+  },
+  {
+    "id": 13,
+    "name": "Mrs. Lata Sharma",
+    "subject": "Administrative Officer",
+    "experience": "18 years",
+    "bio": "Keeps the school machinery running smoothly with a smile.",
+    "avatar": "👩‍💻"
+  },
+  {
+    "id": 14,
+    "name": "Mr. Sunil Verma",
+    "subject": "Librarian",
+    "experience": "10 years",
+    "bio": "Curates a world of books and kindles a love for reading in every child.",
+    "avatar": "🧑‍📚"
+  },
+  {
+    "id": 15,
+    "name": "Ms. Parvati Menon",
+    "subject": "Lab Technician",
+    "experience": "7 years",
+    "bio": "Ensures every experiment is safe, fun, and scientifically accurate.",
+    "avatar": "👩‍🔧"
+  },
+  {
+    "id": 16,
+    "name": "Mr. Deepak Shah",
+    "subject": "Transport In-charge",
+    "experience": "9 years",
+    "bio": "Manages the fleet with GPS precision and utmost care for student safety.",
+    "avatar": "🧑‍✈️"
+  },
+  {
+    "id": 17,
+    "name": "Mrs. Anju Gupta",
+    "subject": "Counsellor & Wellness Coach",
+    "experience": "11 years",
+    "bio": "Provides emotional support and guidance, fostering a happy school environment.",
+    "avatar": "👩‍❤️‍👩"
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "title": "Annual Science Exhibition",
+    "date": "2026-07-15",
+    "location": "School Auditorium",
+    "description": "Students showcase innovative science projects and working models. Parents are welcome to attend."
+  },
+  {
+    "id": 2,
+    "title": "Inter-House Debate Competition",
+    "date": "2026-08-05",
+    "location": "Multipurpose Hall",
+    "description": "Four houses battle it out over contemporary topics. A test of logic and eloquence."
+  },
+  {
+    "id": 3,
+    "title": "Teachers' Day Celebration",
+    "date": "2026-09-05",
+    "location": "School Grounds",
+    "description": "Students honour their teachers with cultural performances, speeches, and a special award ceremony."
+  },
+  {
+    "id": 4,
+    "title": "Alumni Homecoming Meet",
+    "date": "2026-12-20",
+    "location": "Open Air Theatre",
+    "description": "A nostalgic evening where former students reconnect and share their journeys."
+  },
+  {
+    "id": 5,
+    "title": "Sports Day Extravaganza",
+    "date": "2026-10-17",
+    "location": "Sports Complex",
+    "description": "Track events, relays, and team games. An adrenaline-filled day for athletes and cheerleaders alike."
+  },
+  {
+    "id": 6,
+    "title": "Literary Fest 2026",
+    "date": "2026-11-22",
+    "location": "Library & Seminar Hall",
+    "description": "Book readings, poetry slams, and creative writing workshops with guest authors."
+  },
+  {
+    "id": 7,
+    "title": "Winter Carnival & Food Fiesta",
+    "date": "2026-12-18",
+    "location": "School Grounds",
+    "description": "Stalls, games, and delicious food from around the world. Fun for the whole family."
+  },
+  {
+    "id": 8,
+    "title": "Annual Art & Craft Exhibition",
+    "date": "2027-01-12",
+    "location": "Art Gallery",
+    "description": "A visual treat of paintings, sculptures, and recycled art created by students throughout the year."
+  },
+  {
+    "id": 9,
+    "title": "Republic Day Flag Hoisting",
+    "date": "2027-01-26",
+    "location": "School Parade Ground",
+    "description": "Patriotic songs, march-past, and cultural programmes celebrating India's 78th Republic Day."
+  },
+  {
+    "id": 10,
+    "title": "Inter-School Quiz Championship",
+    "date": "2027-02-08",
+    "location": "Auditorium",
+    "description": "Top quizzers from 15 schools compete in science, history, and current affairs."
+  },
+  {
+    "id": 11,
+    "title": "Annual Music & Dance Night",
+    "date": "2027-03-05",
+    "location": "Open Air Theatre",
+    "description": "An evening of spectacular performances by our school bands, choirs, and dance troupes."
+  },
+  {
+    "id": 12,
+    "title": "Founder’s Day & Prize Distribution",
+    "date": "2027-04-02",
+    "location": "Main Auditorium",
+    "description": "Commemorating the school's founding with awards for academic and co-curricular excellence."
+  }
+]

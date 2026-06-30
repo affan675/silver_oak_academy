@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "name": "Amit Verma",
+    "batch": "2010",
+    "occupation": "Software Engineer at Google",
+    "message": "Silver Oak Academy laid the foundation for my problem-solving skills. Forever grateful!",
+    "image": "https://i.pravatar.cc/150?img=1"
+  },
+  {
+    "id": 2,
+    "name": "Riya Sen",
+    "batch": "2012",
+    "occupation": "Cardiologist",
+    "message": "The discipline and empathy I learned here still guide me every day in the hospital.",
+    "image": "https://i.pravatar.cc/150?img=5"
+  },
+  {
+    "id": 3,
+    "name": "Karan Joshi",
+    "batch": "2015",
+    "occupation": "Fashion Designer",
+    "message": "The art classes and encouragement from teachers unlocked my creative potential.",
+    "image": "https://i.pravatar.cc/150?img=3"
+  },
+  {
+    "id": 4,
+    "name": "Neha Patel",
+    "batch": "2018",
+    "occupation": "Environmental Activist",
+    "message": "The eco-club projects sparked a passion that became my life’s mission.",
+    "image": "https://i.pravatar.cc/150?img=9"
+  },
+  {
+    "id": 5,
+    "name": "Rohit Malhotra",
+    "batch": "2011",
+    "occupation": "Investment Banker",
+    "message": "The commerce stream and dedicated mentorship prepared me for the financial world.",
+    "image": "https://i.pravatar.cc/150?img=11"
+  },
+  {
+    "id": 6,
+    "name": "Simran Kaur",
+    "batch": "2013",
+    "occupation": "Architect",
+    "message": "Drafting and design workshops here ignited my passion for building spaces.",
+    "image": "https://i.pravatar.cc/150?img=16"
+  },
+  {
+    "id": 7,
+    "name": "Vikram Ahuja",
+    "batch": "2014",
+    "occupation": "Chef & Restaurateur",
+    "message": "Home science and the cafeteria experiments planted the seed for my culinary career.",
+    "image": "https://i.pravatar.cc/150?img=12"
+  },
+  {
+    "id": 8,
+    "name": "Ananya Rao",
+    "batch": "2016",
+    "occupation": "Data Scientist",
+    "message": "The computer lab and logic puzzles shaped me into an analytical thinker.",
+    "image": "https://i.pravatar.cc/150?img=20"
+  },
+  {
+    "id": 9,
+    "name": "Arjun Nair",
+    "batch": "2017",
+    "occupation": "Professional Cricketer",
+    "message": "The sports facilities and coach’s belief gave me the confidence to go pro.",
+    "image": "https://i.pravatar.cc/150?img=21"
+  },
+  {
+    "id": 10,
+    "name": "Ishita Gupta",
+    "batch": "2019",
+    "occupation": "Journalist",
+    "message": "Writing for the school magazine taught me to chase truth and tell stories.",
+    "image": "https://i.pravatar.cc/150?img=25"
+  },
+  {
+    "id": 11,
+    "name": "Rahul Sharma",
+    "batch": "2010",
+    "occupation": "Civil Services Officer",
+    "message": "The value-based education here inspired me to serve the nation.",
+    "image": "https://i.pravatar.cc/150?img=27"
+  },
+  {
+    "id": 12,
+    "name": "Pooja Das",
+    "batch": "2012",
+    "occupation": "Clinical Psychologist",
+    "message": "The supportive counselling cell sparked my interest in mental health.",
+    "image": "https://i.pravatar.cc/150?img=31"
+  },
+  {
+    "id": 13,
+    "name": "Aryan Khatri",
+    "batch": "2014",
+    "occupation": "Robotics Engineer",
+    "message": "The science exhibition and robotics club set me on this incredible path.",
+    "image": "https://i.pravatar.cc/150?img=33"
+  },
+  {
+    "id": 14,
+    "name": "Megha Sinha",
+    "batch": "2015",
+    "occupation": "Chartered Accountant",
+    "message": "The commerce faculty’s rigorous training made CA finals feel manageable.",
+    "image": "https://i.pravatar.cc/150?img=36"
+  },
+  {
+    "id": 15,
+    "name": "Varun Thakur",
+    "batch": "2018",
+    "occupation": "Musician & Composer",
+    "message": "The annual music fest was the stage where my dreams took flight.",
+    "image": "https://i.pravatar.cc/150?img=40"
+  },
+  {
+    "id": 16,
+    "name": "Sanya Kapoor",
+    "batch": "2020",
+    "occupation": "Medical Student",
+    "message": "The biology labs and caring teachers confirmed my love for medicine.",
+    "image": "https://i.pravatar.cc/150?img=44"
+  },
+  {
+    "id": 17,
+    "name": "Dev Mishra",
+    "batch": "2013",
+    "occupation": "Wildlife Photographer",
+    "message": "The nature club expeditions taught me to see the world through a lens.",
+    "image": "https://i.pravatar.cc/150?img=45"
+  },
+  {
+    "id": 18,
+    "name": "Tanvi Bhatt",
+    "batch": "2016",
+    "occupation": "UX Designer",
+    "message": "Art and computer classes blended into a career creating beautiful digital experiences.",
+    "image": "https://i.pravatar.cc/150?img=49"
+  },
+  {
+    "id": 19,
+    "name": "Yashwant Rao",
+    "batch": "2019",
+    "occupation": "Startup Founder",
+    "message": "The entrepreneurship cell gave me the courage to launch my own venture.",
+    "image": "https://i.pravatar.cc/150?img=50"
+  },
+  {
+    "id": 20,
+    "name": "Jhanvi Patel",
+    "batch": "2021",
+    "occupation": "Law Student",
+    "message": "Debates and civics lessons ignited my passion for justice and advocacy.",
+    "image": "https://i.pravatar.cc/150?img=55"
+  }
+]

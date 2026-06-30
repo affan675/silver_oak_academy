@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html class="light" lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Light mode favicon (warm orange/yellow) -->
+  <link rel="icon" type="image/svg+xml" media="(prefers-color-scheme: light)" href="data:image/svg+xml,
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'>
+  <defs>
+    <linearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'>
+      <stop offset='0%25' stop-color='%23f97316'/>
+      <stop offset='100%25' stop-color='%23eab308'/>
+    </linearGradient>
+  </defs>
+  <circle cx='50' cy='50' r='48' fill='url(%23g)' stroke='%23ffffff' stroke-width='3'/>
+  <path d='M30 70 L30 40 Q50 20 70 40 L70 70 Q50 55 30 70' fill='%23ffffff'/>
+  <line x1='50' y1='20' x2='50' y2='10' stroke='%23ffffff' stroke-width='2'/>
+  <circle cx='50' cy='8' r='3' fill='%23ffffff'/>
+  <text x='50' y='85' text-anchor='middle' fill='%23ffffff' font-size='11' font-family='Arial, sans-serif' font-weight='bold'>SOA</text>
+</svg>">
+
+  <!-- Dark mode favicon (darker background, vibrant icon) -->
+  <link rel="icon" type="image/svg+xml" media="(prefers-color-scheme: dark)" href="data:image/svg+xml,
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'>
+  <defs>
+    <linearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'>
+      <stop offset='0%25' stop-color='%23f97316'/>
+      <stop offset='100%25' stop-color='%23eab308'/>
+    </linearGradient>
+  </defs>
+  <circle cx='50' cy='50' r='48' fill='%23111827' stroke='%23f97316' stroke-width='3'/>
+  <path d='M30 70 L30 40 Q50 20 70 40 L70 70 Q50 55 30 70' fill='url(%23g)'/>
+  <line x1='50' y1='20' x2='50' y2='10' stroke='%23f97316' stroke-width='2'/>
+  <circle cx='50' cy='8' r='3' fill='%23f97316'/>
+  <text x='50' y='85' text-anchor='middle' fill='%23f97316' font-size='11' font-family='Arial, sans-serif' font-weight='bold'>SOA</text>
+</svg>">
+  <title>Silver Oak Academy – Home</title>
+  <!-- Tailwind CSS Play CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+
+<body class="bg-white dark:bg-gray-950 text-gray-900 dark:text-gray-100 transition-colors duration-300">
+
+  <div id="header-container"></div>
+
+  <main>
+    <!-- Hero Section with internet background image -->
+    <section class="relative bg-cover bg-center bg-no-repeat overflow-hidden"
+      style="background-image: url('https://images.unsplash.com/photo-1580582932707-520aed937b7b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1950&q=80');">
+      <!-- Warm overlay -->
+      <div
+        class="absolute inset-0 bg-gradient-to-br from-orange-500/80 to-yellow-500/80 dark:from-gray-900/90 dark:to-gray-800/90">
+      </div>
+      <div class="relative max-w-7xl mx-auto px-4 py-28 sm:py-36 lg:py-44 text-center text-white">
+        <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight mb-6 drop-shadow-lg">
+          Silver Oak Academy
+        </h1>
+        <p class="text-xl sm:text-2xl lg:text-3xl font-light mb-8 opacity-90 drop-shadow">
+          Nurturing Minds, Building Futures
+        </p>
+        <a href="academics.html"
+          class="inline-block bg-white text-orange-600 hover:bg-orange-50 font-semibold py-3 px-8 rounded-full shadow-xl transition transform hover:scale-105 hover:shadow-2xl">
+          Explore Academics
+        </a>
+      </div>
+      <!-- Decorative floating shapes -->
+      <div class="absolute top-20 left-10 w-20 h-20 bg-white/10 rounded-full float-animation"></div>
+      <div class="absolute bottom-16 right-16 w-32 h-32 bg-white/5 rounded-full float-animation-reverse"></div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-16 bg-yellow-50 dark:bg-gray-900">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl font-bold text-center mb-12 text-gray-900 dark:text-white section-title">Our School at a
+          Glance</h2>
+        <div id="stats-container" class="grid grid-cols-2 md:grid-cols-4 gap-6">
+          <!-- Dynamic stats will load here -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Upcoming Events Preview -->
+    <section class="py-16">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl font-bold text-center mb-12 text-gray-900 dark:text-white section-title">Upcoming Events
+        </h2>
+        <div id="events-container" class="grid md:grid-cols-2 gap-8">
+          <!-- First 2 events dynamically loaded -->
+        </div>
+        <div class="text-center mt-10">
+          <a href="events.html"
+            class="inline-block bg-orange-500 hover:bg-orange-600 text-white font-semibold py-2 px-6 rounded-lg transition shadow-md hover:shadow-lg">View
+            All Events</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-container"></div>
+
+  <script src="js/main.js"></script>
+  <script src="js/data-fetch.js"></script>
+</body>
+
+</html>

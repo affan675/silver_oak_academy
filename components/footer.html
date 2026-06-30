@@ -1,0 +1,78 @@
+<footer class="bg-gray-900 text-gray-200 border-t-2 border-indigo-500">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+      <!-- Quick Links -->
+      <div>
+        <h3 class="text-lg font-semibold mb-4 text-white">Quick Links</h3>
+        <ul class="space-y-2 text-sm">
+          <li><a href="index.html" class="hover:text-indigo-400 transition-colors">Home</a></li>
+          <li><a href="about.html" class="hover:text-indigo-400 transition-colors">About</a></li>
+          <li><a href="academics.html" class="hover:text-indigo-400 transition-colors">Academics</a></li>
+          <li><a href="faculty.html" class="hover:text-indigo-400 transition-colors">Faculty</a></li>
+          <li><a href="events.html" class="hover:text-indigo-400 transition-colors">Events</a></li>
+          <li><a href="alumni.html" class="hover:text-indigo-400 transition-colors">Alumni</a></li>
+          <li><a href="contact.html" class="hover:text-indigo-400 transition-colors">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact & Address -->
+      <div>
+        <h3 class="text-lg font-semibold mb-4 text-white">Contact</h3>
+        <ul class="space-y-2 text-sm">
+          <li>📍 123 Learning Lane, Education City</li>
+          <li>📞 +91 98765 43210</li>
+          <li>✉️ info@silveroakacademy.edu</li>
+          <li>🕒 Office: Mon–Fri, 8 AM – 4 PM</li>
+        </ul>
+      </div>
+
+      <!-- Open Status with Glowing Badge -->
+      <div class="text-center md:text-right">
+        <h3 class="text-lg font-semibold mb-4 text-white">Status</h3>
+        <div id="open-status-badge" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-gray-800 text-sm font-medium transition-colors duration-500">
+          <span id="status-dot" class="w-3 h-3 rounded-full bg-red-500"></span>
+          <span id="status-text">Checking...</span>
+        </div>
+        <p class="text-xs text-gray-500 mt-2">Based on office hours</p>
+      </div>
+    </div>
+
+    <div class="border-t border-gray-700 mt-8 pt-6 text-center text-sm text-gray-500">
+      <p>© 2026 Silver Oak Academy. Nurturing Minds, Building Futures.</p>
+      <p class="mt-1">🌓 Your theme preference is saved locally.</p>
+    </div>
+  </div>
+
+  <!-- Internal script to update open status (will be executed by main.js after injection) -->
+  <script>
+    (function() {
+      const badge = document.getElementById('open-status-badge');
+      const dot = document.getElementById('status-dot');
+      const text = document.getElementById('status-text');
+      if (!badge || !dot || !text) return;
+
+      const now = new Date();
+      const day = now.getDay(); // 0 = Sunday, 6 = Saturday
+      const hour = now.getHours();
+      const minute = now.getMinutes();
+      const currentTime = hour * 60 + minute; // minutes since midnight
+
+      const isWeekday = day >= 1 && day <= 5; // Mon-Fri
+      const officeOpen = 8 * 60;   // 08:00
+      const officeClose = 16 * 60; // 16:00
+
+      const isOpen = isWeekday && currentTime >= officeOpen && currentTime < officeClose;
+
+      if (isOpen) {
+        dot.className = 'w-3 h-3 rounded-full bg-green-500 badge-open';
+        text.textContent = 'Open Now';
+        text.className = 'glow-text-open text-green-400';
+      } else {
+        dot.className = 'w-3 h-3 rounded-full bg-red-500';
+        text.textContent = 'Closed';
+        text.className = 'glow-text-closed text-red-400';
+      }
+    })();
+  </script>
+</footer>

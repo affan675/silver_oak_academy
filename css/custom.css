@@ -1,0 +1,87 @@
+@layer base {
+  body {
+    @apply transition-colors duration-300;
+  }
+  html.light body {
+    @apply bg-white text-gray-900;
+  }
+  html.dark body {
+    @apply bg-gray-950 text-gray-100;
+  }
+}
+
+@layer components {
+  /* Super hover card – scale, shadow, and a subtle glow border ||     @apply relative overflow-hidden transition-all duration-300 ease-out;
+ */
+  .card-hover {
+    border: 1px solid transparent;
+  }
+  .card-hover::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    z-index: -1;
+  }
+  .card-hover:hover {
+    transform: translateY(-4px) scale(1.02);
+    box-shadow: 0 25px 30px -10px rgba(99, 102, 241, 0.25);
+    border-color: rgba(99, 102, 241, 0.4);
+  }
+  .card-hover:hover::before {
+    opacity: 1;
+  }
+  .dark .card-hover:hover {
+    box-shadow: 0 25px 30px -10px rgba(139, 92, 246, 0.4);
+    border-color: rgba(139, 92, 246, 0.6);
+  }
+  .dark .card-hover::before {
+    background: linear-gradient(135deg, #4f46e5, #7c3aed);
+  }
+
+  /* Glowing text for open badge */
+  .glow-text-open {
+    text-shadow: 0 0 8px rgba(34, 197, 94, 0.6);
+  }
+  .glow-text-closed {
+    text-shadow: 0 0 8px rgba(239, 68, 68, 0.6);
+  }
+
+  /* Floating animation for hero shapes */
+  @keyframes float {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-20px); }
+  }
+  .float-animation {
+    animation: float 6s ease-in-out infinite;
+  }
+  .float-animation-reverse {
+    animation: float 8s ease-in-out infinite reverse;
+  }
+
+  /* Pulse glow for open badge */
+  @keyframes pulse-glow {
+    0%, 100% { box-shadow: 0 0 8px rgba(34, 197, 94, 0.5); }
+    50% { box-shadow: 0 0 18px rgba(34, 197, 94, 0.9); }
+  }
+  .badge-open {
+    animation: pulse-glow 2s infinite;
+  }
+
+  /* Section title with underline accent */
+  .section-title {
+    @apply text-3xl font-bold text-center mb-12 text-gray-900 dark:text-white relative;
+  }
+  .section-title::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background: linear-gradient(to right, #6366f1, #8b5cf6);
+    margin: 0.75rem auto 0;
+    border-radius: 2px;
+  }
+}
